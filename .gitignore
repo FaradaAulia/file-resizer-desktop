@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+hasil_resize/
+.DS_Store
+Thumbs.db
